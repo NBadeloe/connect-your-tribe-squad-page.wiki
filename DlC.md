@@ -14,6 +14,8 @@ Het is ook mogelijk om een member op basis van een slug op te halen vanuit de ap
 Het ontwerp heb ik zonder voorwerk gedaan om dat ik wilde focussen op de technologie achter het ophalen van data uit een api. Ook wilde ik mezelf de kans geven om meeer freestyle te spelen met mijn design. Ik heb wel de kleuren gbruikt van de fdnd styleguide.
 
 ![image](https://user-images.githubusercontent.com/48018083/232345514-6a47ea43-6df9-4d14-bafd-e175d38645d8.png)
+![image](https://user-images.githubusercontent.com/48018083/232346440-d7e3ea87-c1e9-47c8-8285-291bb5d8d100.png)
+Mijn website met de verwerkte kleuren in de achtegrond.
 
 # Bouwen
 
