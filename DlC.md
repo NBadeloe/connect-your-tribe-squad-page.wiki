@@ -58,6 +58,10 @@ Ik heb feedback gevraag aan shauri en hij heeft de volgend [issues](https://gith
 ![image](https://github.com/NBadeloe/connect-your-tribe-squad-page/assets/48018083/2d23bdeb-4827-4bc4-a546-ca808a80a01b)
 
 Ik heb dit daarna verwerkt in mijn project:
+Oude design:
+![](https://github.com/NBadeloe/connect-your-tribe-squad-page/blob/main/docs/old.gif)
+
+Nieuwe design:
 ![](https://github.com/NBadeloe/connect-your-tribe-squad-page/blob/main/docs/Recording%202023-05-30%20at%2013.41.29.gif)
 Ik heb de volgende punten verwerkt:
 -meer info
