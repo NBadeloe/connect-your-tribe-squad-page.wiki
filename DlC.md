@@ -17,6 +17,13 @@ Het ontwerp heb ik zonder voorwerk gedaan om dat ik wilde focussen op de technol
 ![image](https://user-images.githubusercontent.com/48018083/232346440-d7e3ea87-c1e9-47c8-8285-291bb5d8d100.png)
 Mijn website met de verwerkte kleuren in de achtegrond.
 
+## feedback 
+Na feedback van shauri heb ik mijn kaartje een herdesign gegegeven. Ik heb dit voorbeeld er bij gehouden om meer te spelen met glasmorphism
+![image](https://github.com/NBadeloe/connect-your-tribe-squad-page/assets/48018083/28cae440-f4a4-4287-8741-72d869ac940e)
+[link naar artikel](https://hype4.academy/articles/design/glassmorphism-in-2021)
+
+
+
 # Bouwen
 
 ## opzet nieuw project
@@ -36,6 +43,12 @@ zie de comments in de volgende files:
 * [index.js](https://github.com/NBadeloe/connect-your-tribe-squad-page/blob/main/index.js)
 * [index.ejs](https://github.com/NBadeloe/connect-your-tribe-squad-page/blob/main/views/index.ejs)
 
+## feedback
+Ik heb doormiddel van nth of type er voor gezorgd dat de kaartjes verschillende kleuren krijgen.
+
+![image](https://github.com/NBadeloe/connect-your-tribe-squad-page/assets/48018083/8a43e942-9d5d-4676-a520-b91665460cff)
+
+dus in dit geval de van de setjes van 4 pakt het de aantal na de +( dus het 2e item van de set van 4 wordt in code (4n + 2))
 # Intergeren
 helaas heb ik nogsteeds problemen met het hosten van de website
 # Testen
@@ -46,3 +59,8 @@ Ik heb feedback gevraag aan shauri en hij heeft de volgend [issues](https://gith
 
 Ik heb dit daarna verwerkt in mijn project:
 img
+Ik heb de volgende punten verwerkt:
+-meer info
+-typografie
+-border radius
+-glassmorphism
